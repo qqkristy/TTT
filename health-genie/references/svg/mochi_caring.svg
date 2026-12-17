@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#F6F3EC"/><g transform="translate(153.60 153.60) scale(3.5840)"><ellipse cx="100" cy="190" rx="62" ry="8" fill="#E2CDB6"></ellipse>
+        <path d="M142 172C170 170 184 152 176 136" stroke="#9C7250" stroke-width="14" stroke-linecap="round" fill="none"></path>
+        <ellipse cx="100" cy="138" rx="48" ry="50" fill="#B98A64"></ellipse>
+        <ellipse cx="100" cy="146" rx="32" ry="36" fill="#EAD3B8"></ellipse>
+        <ellipse cx="74" cy="182" rx="17" ry="10" fill="#9C7250"></ellipse>
+        <ellipse cx="126" cy="182" rx="17" ry="10" fill="#9C7250"></ellipse>
+        <rect x="59" y="167" width="30" height="13" rx="5" fill="#FBF8F2" stroke="#5E8C6A" stroke-width="2"></rect>
+        <path d="M68 167v13M77 167v13" stroke="#5E8C6A" stroke-width="2"></path>
+        <circle cx="60" cy="52" r="10" fill="#9C7250"></circle>
+        <circle cx="140" cy="52" r="10" fill="#9C7250"></circle>
+        <circle cx="100" cy="74" r="42" fill="#B98A64"></circle>
+        <ellipse cx="100" cy="90" rx="25" ry="19" fill="#EAD3B8"></ellipse><ellipse cx="80" cy="134" rx="10" ry="8" fill="#9C7250"></ellipse><ellipse cx="120" cy="134" rx="10" ry="8" fill="#9C7250"></ellipse><path d="M100 147.5C82.0 135.5 83.5 120.5 92.5 120.5C97.8 120.5 100 125.0 100 128.0C100 125.0 102.2 120.5 107.5 120.5C116.5 120.5 118.0 135.5 100 147.5Z" fill="#EE8E78"></path><ellipse cx="100" cy="82" rx="7" ry="5" fill="#23302A"></ellipse><path d="M78 88H62M78 94H64M122 88H138M122 94H136" stroke="#7A5A40" stroke-width="1.5" stroke-linecap="round"></path><ellipse cx="72" cy="86" rx="7" ry="4" fill="#F2B8A0"></ellipse><ellipse cx="128" cy="86" rx="7" ry="4" fill="#F2B8A0"></ellipse><path d="M76.0 61.0L89.5 56.5M124.0 61.0L110.5 56.5" stroke="#23302A" stroke-width="2.2" stroke-linecap="round"></path><circle cx="84" cy="70" r="5" fill="#23302A"></circle><circle cx="85.8" cy="68.2" r="1.8" fill="#FFFFFF"></circle><circle cx="116" cy="70" r="5" fill="#23302A"></circle><circle cx="117.8" cy="68.2" r="1.8" fill="#FFFFFF"></circle><path d="M95.8 93Q100 96.0 104.2 93" stroke="#23302A" stroke-width="2.6" fill="none" stroke-linecap="round"></path></g></svg>
