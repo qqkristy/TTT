@@ -1,33 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#ffc0cb">
+	<title>Tic-Tac-Toe</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
 <body>
 
-	<h1>Tic-Tac-Toe</h1>
+	<main class="game">
+		<h1>Tic-Tac-Toe</h1>
 
-	<table>
+		<p id="status" class="status" aria-live="polite">O's turn</p>
 
-		<tr>
-			<td id="ttt11" onClick="playRound(this);"></td>
-			<td id="ttt12" onClick="playRound(this);"></td>
-			<td id="ttt13" onClick="playRound(this);"></td>
-		</tr>
+		<table class="board" role="grid" aria-label="Tic-Tac-Toe board">
 
-		<tr>
-			<td id="ttt21" onClick="playRound(this);"></td>
-			<td id="ttt22" onClick="playRound(this);"></td>
-			<td id="ttt23" onClick="playRound(this);"></td>
-		</tr>
+			<tr>
+				<td id="ttt11" onClick="playRound(this);"></td>
+				<td id="ttt12" onClick="playRound(this);"></td>
+				<td id="ttt13" onClick="playRound(this);"></td>
+			</tr>
 
-		<tr>
-			<td id="ttt31" onClick="playRound(this);"></td>
-			<td id="ttt32" onClick="playRound(this);"></td>
-			<td id="ttt33" onClick="playRound(this);"></td>
-		</tr>
+			<tr>
+				<td id="ttt21" onClick="playRound(this);"></td>
+				<td id="ttt22" onClick="playRound(this);"></td>
+				<td id="ttt23" onClick="playRound(this);"></td>
+			</tr>
 
-	</table>
+			<tr>
+				<td id="ttt31" onClick="playRound(this);"></td>
+				<td id="ttt32" onClick="playRound(this);"></td>
+				<td id="ttt33" onClick="playRound(this);"></td>
+			</tr>
 
-	<link rel="stylesheet" type="text/css" href="style.css">
-	<link href='http://fonts.googleapis.com/css?family=Open+Sans:300,400,700' rel='stylesheet' type='text/css'>
+		</table>
+
+		<button id="restart" class="restart" type="button" onClick="clearTable();">New game</button>
+	</main>
+
 	<script type="text/javascript" src="index.js"></script>
 </body>
 </html>

@@ -1,16 +1,138 @@
-body {
-	font-family: 'Open Sans', sans-serif;
+*, *::before, *::after {
+	box-sizing: border-box;
 }
 
-table {
-	height:150px;
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	min-height: 100dvh;
+	font-family: 'Open Sans', sans-serif;
+	color: #444;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+		max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+
+.game {
+	width: 100%;
+	max-width: 420px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+}
+
+h1 {
+	margin: 0;
+	font-size: clamp(1.75rem, 8vw, 2.5rem);
+	font-weight: 700;
+	text-align: center;
+}
+
+.status {
+	margin: 0;
+	min-height: 1.5em;
+	font-size: clamp(1.1rem, 5vw, 1.4rem);
+	text-align: center;
+}
+
+/* The board scales with the screen but never gets bigger than 420px,
+   and stays small enough to fit with the title and button on short screens. */
+.board {
+	--size: min(100%, 420px, calc(100dvh - 240px));
+	width: var(--size);
+	min-width: 240px;
+	aspect-ratio: 1 / 1;
+	table-layout: fixed;
+	border-collapse: collapse;
 	background: pink;
+	border-radius: 12px;
+	overflow: hidden;
 }
 
 tr, td {
-	width: 50px;
 	border: 1px solid grey;
 	color: grey;
 	text-align: center;
-	height: 50px;
+	vertical-align: middle;
+}
+
+td {
+	width: 33.333%;
+	height: 33.333%;
+	font-size: clamp(2.5rem, 16vw, 5rem);
+	font-weight: 300;
+	line-height: 1;
+	cursor: pointer;
+	user-select: none;
+	-webkit-user-select: none;
+	-webkit-tap-highlight-color: transparent;
+	/* Removes the double-tap-to-zoom delay on mobile */
+	touch-action: manipulation;
+	transition: background-color 0.15s ease;
+}
+
+td:active {
+	background-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (hover: hover) {
+	td:hover {
+		background-color: rgba(255, 255, 255, 0.3);
+	}
+}
+
+.restart {
+	min-height: 48px;
+	padding: 12px 28px;
+	font: inherit;
+	font-size: 1.05rem;
+	font-weight: 700;
+	color: #444;
+	background: pink;
+	border: 1px solid grey;
+	border-radius: 999px;
+	cursor: pointer;
+	touch-action: manipulation;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.restart:active {
+	background: #f7a8b8;
+}
+
+/* Short landscape screens (phones held sideways): put the board beside the controls */
+@media (orientation: landscape) and (max-height: 500px) {
+	.game {
+		max-width: 720px;
+		display: grid;
+		grid-template-columns: 1fr auto;
+		grid-template-areas:
+			"title  board"
+			"status board"
+			"button board";
+		align-items: center;
+		column-gap: 24px;
+		row-gap: 8px;
+	}
+
+	h1 { grid-area: title; align-self: end; }
+	.status { grid-area: status; }
+	.restart { grid-area: button; justify-self: center; align-self: start; }
+
+	.board {
+		grid-area: board;
+		--size: calc(100dvh - 32px);
+		width: var(--size);
+		min-width: 0;
+	}
+
+	td { font-size: clamp(2rem, 12vh, 4rem); }
 }
