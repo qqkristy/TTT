@@ -1,5 +1,7 @@
 # Health Genie：角色定風格素材包
 
+> **主角已改成你設計的 My Plant Buddy 小草。** 它的提示詞和 LoRA 素材整理方法在 [`plant-buddy/README.md`](plant-buddy/README.md)。這一頁下面是之前扁平版 Sprout、Mochi、小雲的素材，留作參考，不要和 Plant Buddy 混在同一個 LoRA 裡訓練。
+
 這個資料夾是給 ComfyUI + Z-Image 用的起始素材，目標是把 Sprout 小芽、Mochi 麻糬、Gen 小雲的扁平風格固定下來，再訓練一個 LoRA，之後每張圖都保持同一個樣子。
 
 > 這裡的圖都是照設計稿畫出來的向量圖，不是模型產出的圖。它們是「標準答案」，用來當參考圖和訓練起點。
